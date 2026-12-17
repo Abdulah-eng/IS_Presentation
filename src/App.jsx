@@ -1,0 +1,33 @@
+import React from 'react';
+import { Deck } from './components/DeckPrimitives';
+import {
+  BrandsSlide,
+  ChatGptSlide,
+  HowItWorksSlide,
+  LiveDemoSlide,
+  ThankYouSlide,
+  TitleSlide,
+} from './slides/PlaceholderSlides';
+import { ArchitectureSlide } from './slides/ArchitectureSlide';
+import { ObjectivesSlide } from './slides/ObjectivesSlide';
+import { RequirementsSlide } from './slides/RequirementsSlide';
+import { TeamWorkSlide } from './slides/TeamWorkSlide';
+import { TestingSlide } from './slides/TestingSlide';
+
+const SLIDES = [
+  { id: 'title', label: 'Project Hydra', steps: 0, Component: TitleSlide },
+  { id: 'chatgpt', label: 'The ChatGPT answer', steps: 1, Component: ChatGptSlide },
+  { id: 'brands', label: 'Ten brands left out', steps: 2, Component: BrandsSlide },
+  { id: 'how', label: 'How HAIGE works', steps: 2, Component: HowItWorksSlide },
+  { id: 'architecture', label: 'System architecture', steps: 0, Component: ArchitectureSlide },
+  { id: 'objectives', label: 'Objectives', steps: 0, Component: ObjectivesSlide },
+  { id: 'requirements', label: 'Requirements and design', steps: 0, Component: RequirementsSlide },
+  { id: 'progress', label: 'Team work division', steps: 0, Component: TeamWorkSlide },
+  { id: 'testing', label: 'Testing and verification', steps: 0, Component: TestingSlide },
+  { id: 'demo', label: 'Live demo', steps: 0, Component: LiveDemoSlide },
+  { id: 'thanks', label: 'Thank you', steps: 0, Component: ThankYouSlide },
+];
+
+export default function App() {
+  return <Deck slides={SLIDES} />;
+}
