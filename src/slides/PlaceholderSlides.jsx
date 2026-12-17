@@ -1,6 +1,5 @@
 import React from 'react';
 import { motion } from 'framer-motion';
-import { X } from '@phosphor-icons/react';
 import { EASE, Reveal, WordTitle } from '../components/DeckPrimitives';
 
 export function TitleSlide() {
@@ -67,239 +66,31 @@ export function TitleSlide() {
   );
 }
 
-export function ChatGptSlide({ step }) {
-  return (
-    <div className="center-col" style={{ justifyContent: 'center' }}>
-      <Reveal y={40} duration={0.9} style={{ position: 'relative', width: 1400 }}>
-        <img
-          src="/img/chatgpt.png"
-          alt="ChatGPT asked 'which is the best brand to buy shalwar kameez in islamabad' and recommending only J. (Junaid Jamshed)"
-          style={{
-            display: 'block',
-            width: '100%',
-            borderRadius: 6,
-            boxShadow: '0 30px 80px rgb(1 1 44 / 0.18)',
-          }}
-          draggable={false}
-        />
-        <motion.div
-          initial={false}
-          animate={step >= 1 ? { opacity: 1, scale: 1 } : { opacity: 0, scale: 1.08 }}
-          transition={{ duration: 0.5, ease: EASE }}
-          style={{
-            position: 'absolute',
-            left: '16.3%',
-            top: '37.4%',
-            width: '23.4%',
-            height: '5.6%',
-            border: '4px solid #ffd43b',
-            borderRadius: 10,
-            boxShadow: '0 0 0 9999px rgb(0 0 0 / 0.45)',
-          }}
-        />
-        <motion.div
-          initial={false}
-          animate={step >= 1 ? { opacity: 1, y: 0 } : { opacity: 0, y: 12 }}
-          transition={{ duration: 0.5, ease: EASE, delay: step >= 1 ? 0.25 : 0 }}
-          style={{
-            position: 'absolute',
-            left: '16.3%',
-            top: '22.6%',
-            background: '#ffd43b',
-            color: '#01012c',
-            fontWeight: 800,
-            fontSize: 28,
-            padding: '9px 20px',
-            borderRadius: 10,
-          }}
-        >
-          One brand. That&apos;s the whole answer.
-        </motion.div>
-      </Reveal>
-    </div>
-  );
-}
-
-const BRANDS = [
-  { name: 'Edenrobe', src: '/img/brands/edenrobe.png', h: 44 },
-  { name: 'Khaadi', src: '/img/brands/khaadi.svg', h: 84 },
-  { name: 'Ideas by Gul Ahmed', src: '/img/brands/ideas.png', h: 70 },
-  { name: 'Bonanza Satrangi', src: '/img/brands/bonanza.svg', h: 30 },
-  { name: 'Sapphire', src: '/img/brands/sapphire.svg', h: 30, mono: true },
-  { name: 'Alkaram Studio', src: '/img/brands/alkaram.png', h: 52 },
-  { name: 'Almirah', src: '/img/brands/almirah.png', h: 66 },
-  { name: 'Cambridge', src: '/img/brands/cambridge.png', h: 116 },
-  { name: 'Diners', src: '/img/brands/diners.png', h: 40 },
-  { name: 'Amir Adnan', src: '/img/brands/amiradnan.png', h: 66 },
-];
-
-export function BrandsSlide({ step }) {
-  const showBrands = step >= 1;
-  const showMissing = step >= 2;
-  const cardW = 300;
-  const cardH = 168;
-  const cols = 5;
-  const startX = 154;
-  const startY = 560;
-  const center = { x: 960, y: 400 };
-
-  return (
-    <div className="slide">
-      <div className="center-col" style={{ paddingTop: 92, gap: 26 }}>
-        <WordTitle>One answer. One brand.</WordTitle>
-        <Reveal delay={0.35}>
-          <p className="subtitle light" style={{ margin: 0 }}>
-            {showBrands
-              ? 'These ten sell shalwar kameez in Islamabad too. ChatGPT never mentioned them.'
-              : 'Asked for the best shalwar kameez brand in Islamabad, ChatGPT named J.'}
-          </p>
-        </Reveal>
-      </div>
-
-      <motion.div
-        initial={{ opacity: 0, scale: 0.85 }}
-        animate={{ opacity: 1, scale: 1 }}
-        transition={{ duration: 0.8, ease: EASE, delay: 0.45 }}
-        style={{
-          position: 'absolute',
-          left: center.x - 170,
-          top: center.y - 92,
-          width: 340,
-          height: 184,
-          background: '#fff',
-          border: '3px solid var(--ink)',
-          borderRadius: 18,
-          display: 'grid',
-          placeItems: 'center',
-          zIndex: 2,
-        }}
-      >
-        <img src="/img/brands/jj.svg" alt="J. (Junaid Jamshed)" style={{ height: 104 }} draggable={false} />
-        <span
-          style={{
-            position: 'absolute',
-            top: -20,
-            background: 'var(--ink)',
-            color: '#fff',
-            fontSize: 18,
-            fontWeight: 700,
-            padding: '7px 16px',
-            borderRadius: 999,
-            whiteSpace: 'nowrap',
-          }}
-        >
-          Recommended
-        </span>
-      </motion.div>
-
-      {BRANDS.map((brand, idx) => {
-        const col = idx % cols;
-        const row = Math.floor(idx / cols);
-        const x = startX + col * 328;
-        const y = startY + row * 196;
-        const dx = center.x - (x + cardW / 2);
-        const dy = center.y - (y + cardH / 2);
-
-        return (
-          <motion.div
-            key={brand.name}
-            initial={{ opacity: 0, x: dx, y: dy, scale: 0.3 }}
-            animate={showBrands ? { opacity: 1, x: 0, y: 0, scale: 1 } : { opacity: 0, x: dx, y: dy, scale: 0.3 }}
-            transition={
-              showBrands
-                ? { type: 'spring', stiffness: 90, damping: 16, delay: idx * 0.06 }
-                : { duration: 0.35, ease: EASE }
-            }
-            style={{ position: 'absolute', left: x, top: y, width: cardW, height: cardH }}
-          >
-            <div
-              style={{
-                position: 'absolute',
-                inset: 0,
-                background: '#fff',
-                border: `2px ${showMissing ? 'dashed' : 'solid'} ${showMissing ? '#c9c9d6' : '#e3e3ec'}`,
-                borderRadius: 18,
-                transition: 'border-color 0.5s',
-              }}
-            />
-            <motion.div
-              animate={{
-                opacity: showMissing ? 0.28 : 1,
-                filter: `grayscale(${Number(showMissing)})${brand.mono ? ' brightness(0)' : ''}`,
-              }}
-              transition={{ duration: 0.6, delay: showMissing ? idx * 0.07 : 0 }}
-              style={{
-                position: 'absolute',
-                inset: '0 0 34px',
-                display: 'grid',
-                placeItems: 'center',
-                filter: brand.mono ? 'brightness(0)' : undefined,
-              }}
-            >
-              <img
-                src={brand.src}
-                alt={brand.name}
-                style={{ height: brand.h, maxWidth: 244, objectFit: 'contain' }}
-                draggable={false}
-              />
-            </motion.div>
-            <div
-              style={{
-                position: 'absolute',
-                left: 0,
-                right: 0,
-                bottom: 16,
-                height: 24,
-                textAlign: 'center',
-                fontSize: 17,
-                fontWeight: 600,
-              }}
-            >
-              <motion.span
-                animate={{ opacity: Number(!showMissing) }}
-                transition={{ duration: 0.3, delay: showMissing ? idx * 0.07 : 0 }}
-                style={{ position: 'absolute', inset: 0, color: 'var(--ink-2)' }}
-              >
-                {brand.name}
-              </motion.span>
-              <motion.span
-                initial={false}
-                animate={{ opacity: Number(showMissing), y: showMissing ? 0 : 6 }}
-                transition={{ duration: 0.4, delay: showMissing ? 0.15 + idx * 0.07 : 0 }}
-                style={{
-                  position: 'absolute',
-                  inset: 0,
-                  color: 'var(--miss)',
-                  display: 'flex',
-                  alignItems: 'center',
-                  justifyContent: 'center',
-                  gap: 6,
-                  fontWeight: 700,
-                }}
-              >
-                <X size={16} weight="bold" /> Not mentioned
-              </motion.span>
-            </div>
-          </motion.div>
-        );
-      })}
-
-      <Reveal show={showMissing} delay={0.9} y={16} style={{ position: 'absolute', left: 0, right: 0, top: 960, textAlign: 'center' }}>
-        <p className="subtitle" style={{ margin: 0, fontSize: 38 }}>
-          10 local brands. 0 mentions. If AI doesn&apos;t know you, customers don&apos;t either.
-        </p>
-      </Reveal>
-    </div>
-  );
-}
-
 export function LiveDemoSlide() {
   return (
     <div className="slide" style={{ background: 'var(--ink)', color: '#fff' }}>
-      <div className="center-col" style={{ justifyContent: 'center', gap: 36 }}>
-        <WordTitle size={200} style={{ color: '#fff', letterSpacing: '-0.02em' }}>
+      <div className="center-col" style={{ justifyContent: 'center', gap: 28 }}>
+        <Reveal delay={0.1}>
+          <span
+            style={{
+              fontSize: 21,
+              fontWeight: 700,
+              letterSpacing: '0.12em',
+              color: '#ffd43b',
+              textTransform: 'uppercase',
+            }}
+          >
+            Controlled Laboratory Prototype
+          </span>
+        </Reveal>
+        <WordTitle size={196} style={{ color: '#fff', letterSpacing: '-0.02em' }}>
           Live demo
         </WordTitle>
+        <Reveal delay={0.45}>
+          <p style={{ margin: 0, fontSize: 30, color: '#c9c9e0', textAlign: 'center', fontWeight: 500 }}>
+            Snapshotted Windows 10/11 VMs &nbsp;·&nbsp; Isolated Broker Relay &nbsp;·&nbsp; Autonomous Sentinel Recovery
+          </p>
+        </Reveal>
       </div>
     </div>
   );
