@@ -1,5 +1,4 @@
 import React from 'react';
-import { motion } from 'framer-motion';
 import {
   ArrowRight,
   Clock,
@@ -8,7 +7,7 @@ import {
   TerminalWindow,
   WarningCircle,
 } from '@phosphor-icons/react';
-import { EASE, Reveal, WordTitle } from '../components/DeckPrimitives';
+import { Reveal, WordTitle } from '../components/DeckPrimitives';
 
 const FLOW_CARDS = [
   {
@@ -40,13 +39,12 @@ const SRS_METRICS = [
   { value: '≤ 5 min', label: 'Target verified recovery' },
 ];
 
-export function ProblemSlide({ step }) {
-  const showSolutionBanner = step >= 1;
+export function ProblemSlide() {
 
   return (
     <div className="slide">
       <div className="center-col" style={{ paddingTop: 76, gap: 16 }}>
-        <WordTitle wide>When defenses strike</WordTitle>
+        <WordTitle wide size={96}>When defenses strike</WordTitle>
         <Reveal delay={0.3}>
           <p className="subtitle light" style={{ margin: 0, fontSize: 29 }}>
             Conventional frameworks assume the agent survives. Once removed, the operator only sees silence.
@@ -150,11 +148,10 @@ export function ProblemSlide({ step }) {
         })}
       </div>
 
-      {/* Step 1 yellow callout + Hydra control-problem metrics */}
-      <motion.div
-        initial={false}
-        animate={showSolutionBanner ? { opacity: 1, y: 0 } : { opacity: 0, y: 18 }}
-        transition={{ duration: 0.5, ease: EASE }}
+      {/* Hydra control-problem metrics */}
+      <Reveal
+        delay={0.95}
+        y={18}
         style={{
           position: 'absolute',
           left: 120,
@@ -214,7 +211,7 @@ export function ProblemSlide({ step }) {
             </div>
           ))}
         </div>
-      </motion.div>
+      </Reveal>
     </div>
   );
 }

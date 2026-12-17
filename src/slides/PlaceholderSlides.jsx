@@ -69,7 +69,20 @@ export function TitleSlide() {
 export function LiveDemoSlide() {
   return (
     <div className="slide" style={{ background: 'var(--ink)', color: '#fff' }}>
-      <div className="center-col" style={{ justifyContent: 'center', gap: 28 }}>
+      <div
+        style={{
+          position: 'absolute',
+          left: 128,
+          top: 0,
+          bottom: 0,
+          width: 960,
+          display: 'flex',
+          flexDirection: 'column',
+          justifyContent: 'center',
+          alignItems: 'flex-start',
+          gap: 24,
+        }}
+      >
         <Reveal delay={0.1}>
           <span
             style={{
@@ -83,15 +96,54 @@ export function LiveDemoSlide() {
             Controlled Laboratory Prototype
           </span>
         </Reveal>
-        <WordTitle size={196} style={{ color: '#fff', letterSpacing: '-0.02em' }}>
+        <WordTitle size={172} style={{ color: '#fff', letterSpacing: '-0.025em', textAlign: 'left' }}>
           Live demo
         </WordTitle>
         <Reveal delay={0.45}>
-          <p style={{ margin: 0, fontSize: 30, color: '#c9c9e0', textAlign: 'center', fontWeight: 500 }}>
+          <p style={{ margin: 0, fontSize: 30, lineHeight: 1.4, color: '#c9c9e0', fontWeight: 500 }}>
             Snapshotted Windows 10/11 VMs &nbsp;·&nbsp; Isolated Broker Relay &nbsp;·&nbsp; Autonomous Sentinel Recovery
           </p>
         </Reveal>
       </div>
+
+      {/* Moving 3D crystalline Hydra shield core */}
+      <motion.div
+        initial={{ opacity: 0, scale: 0.82, rotate: -6 }}
+        animate={{
+          opacity: 1,
+          scale: 1,
+          y: [0, -22, 0],
+          rotate: [0, 1.5, 0],
+        }}
+        transition={{
+          opacity: { duration: 0.9, ease: EASE, delay: 0.25 },
+          scale: { duration: 0.9, ease: EASE, delay: 0.25 },
+          y: { duration: 5.8, repeat: Infinity, ease: 'easeInOut', delay: 1.0 },
+          rotate: { duration: 5.8, repeat: Infinity, ease: 'easeInOut', delay: 1.0 },
+        }}
+        style={{
+          position: 'absolute',
+          left: 1110,
+          top: 190,
+          width: 700,
+          height: 700,
+          pointerEvents: 'none',
+        }}
+      >
+        <img
+          src="/img/hydra-core-3d.jpg"
+          alt="3D Hydra crystalline shield core with orbiting security nodes"
+          draggable={false}
+          style={{
+            width: '100%',
+            height: '100%',
+            objectFit: 'contain',
+            mixBlendMode: 'lighten',
+            WebkitMaskImage: 'radial-gradient(circle, black 55%, transparent 78%)',
+            maskImage: 'radial-gradient(circle, black 55%, transparent 78%)',
+          }}
+        />
+      </motion.div>
     </div>
   );
 }

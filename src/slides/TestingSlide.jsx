@@ -42,7 +42,7 @@ export function TestingSlide() {
   return (
     <div className="slide">
       <div className="center-col" style={{ paddingTop: 76, gap: 12 }}>
-        <WordTitle wide>Testing and verification</WordTitle>
+        <WordTitle wide size={92}>Testing and verification</WordTitle>
         <Reveal delay={0.3}>
           <p className="subtitle light" style={{ margin: 0, fontSize: 27 }}>
             Module validation, end-to-end transport integration, and controlled laboratory AV evasion checks

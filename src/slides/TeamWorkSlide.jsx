@@ -30,7 +30,7 @@ export function TeamWorkSlide() {
   return (
     <div className="slide">
       <div className="center-col" style={{ paddingTop: 72, gap: 16 }}>
-        <WordTitle wide>Team work division</WordTitle>
+        <WordTitle wide size={96}>Team work division</WordTitle>
         <Reveal delay={0.3}>
           <p className="subtitle light" style={{ margin: 0, fontSize: 28 }}>
             Each member owns a set of modules, from design and implementation through integration.

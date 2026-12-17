@@ -16,7 +16,7 @@ const MODULES = [
     id: 'M1',
     icon: TerminalWindow,
     label: 'Payload / C2 Agent',
-    count: 12,
+    count: 9,
     desc: 'Executes tasks and reports results',
     contributes: 'Agent Execution & Communication',
   },
@@ -24,7 +24,7 @@ const MODULES = [
     id: 'M2',
     icon: Database,
     label: 'Persistence Layer',
-    count: 13,
+    count: 9,
     desc: 'Maintains persistence mechanisms',
     contributes: 'Survivability',
   },
@@ -32,7 +32,7 @@ const MODULES = [
     id: 'M3',
     icon: Heartbeat,
     label: 'Sentinel Monitor',
-    count: 20,
+    count: 15,
     desc: 'Monitors health and detects incidents',
     contributes: 'Monitoring & Incident Detection',
   },
@@ -40,7 +40,7 @@ const MODULES = [
     id: 'M4',
     icon: Brain,
     label: 'Recovery Planner',
-    count: 13,
+    count: 10,
     desc: 'Plans and selects recovery strategies',
     contributes: 'Intelligent Recovery',
   },
@@ -48,7 +48,7 @@ const MODULES = [
     id: 'M5',
     icon: GearSix,
     label: 'Controller',
-    count: 15,
+    count: 10,
     desc: 'Coordinates and manages devices',
     contributes: 'Central Control',
   },
@@ -56,7 +56,7 @@ const MODULES = [
     id: 'M6',
     icon: CloudArrowUp,
     label: 'Cloud Transport',
-    count: 12,
+    count: 9,
     desc: 'Handles secure communication',
     contributes: 'Reliable Transport',
   },
@@ -64,7 +64,7 @@ const MODULES = [
     id: 'M7',
     icon: Package,
     label: 'Artifact & Build Farm',
-    count: 9,
+    count: 8,
     desc: 'Manages builds and artifacts',
     contributes: 'Artifact Management',
   },
@@ -80,10 +80,10 @@ export function RequirementsSlide() {
   return (
     <div className="slide">
       <div className="center-col" style={{ paddingTop: 72, gap: 14 }}>
-        <WordTitle wide>Requirements and design</WordTitle>
+        <WordTitle wide size={92}>Requirements and design</WordTitle>
         <Reveal delay={0.3}>
-          <p className="subtitle light" style={{ margin: 0, fontSize: 28 }}>
-            Hydra traceability across {MODULES.length} modules — {totalReqs} functional requirements total
+          <p className="subtitle light" style={{ margin: 0, fontSize: 27 }}>
+            Hydra SRS traceability across {MODULES.length} modules — {totalReqs} functional requirements total
           </p>
         </Reveal>
       </div>
@@ -231,12 +231,12 @@ export function RequirementsSlide() {
           className="pill"
           style={{
             padding: '12px 36px',
-            fontSize: 25,
+            fontSize: 23,
             fontWeight: 700,
             background: 'var(--card)',
           }}
         >
-          Total: {totalReqs} Functional Requirements across {MODULES.length} Modules
+          SRS Total: {totalReqs} Functional &nbsp;·&nbsp; 11 Performance &nbsp;·&nbsp; 12 Safety &nbsp;·&nbsp; 13 Security &nbsp;·&nbsp; 10 Business Rules
         </span>
       </Reveal>
     </div>
