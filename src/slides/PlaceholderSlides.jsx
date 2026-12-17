@@ -57,7 +57,7 @@ export function TitleSlide() {
       </Reveal>
       <Reveal delay={1.1} style={{ marginTop: 88, textAlign: 'center', fontSize: 30, lineHeight: 1.42 }}>
         <div style={{ fontWeight: 700 }}>Muhammad Abdullah, Abdullah Saleem</div>
-        <div style={{ color: 'var(--ink-2)' }}>Advisor: Sir Mehadi Hussain | Co-Advisor: Miss Madiha</div>
+        <div style={{ color: 'var(--ink-2)' }}>Advisor: Dr. Mehadi Hussain | Co-Advisor: Dr. Madiha</div>
         <div style={{ color: 'var(--ink-3)', fontSize: 21, marginTop: 14 }}>
           Controlled laboratory research prototype for cybersecurity research and education
         </div>
@@ -198,7 +198,7 @@ export function ThankYouSlide() {
       </Reveal>
       <Reveal delay={1.1} style={{ marginTop: 76, textAlign: 'center', fontSize: 30, lineHeight: 1.45 }}>
         <div style={{ fontWeight: 700 }}>Muhammad Abdullah, Abdullah Saleem</div>
-        <div style={{ color: 'var(--ink-2)' }}>Advisor: Sir Mehadi Hussain | Co-Advisor: Miss Madiha</div>
+        <div style={{ color: 'var(--ink-2)' }}>Advisor: Dr. Mehadi Hussain | Co-Advisor: Dr. Madiha</div>
         <div style={{ color: 'var(--ink-3)', fontSize: 20, marginTop: 12 }}>
           Controlled laboratory research prototype for cybersecurity research and education
         </div>
