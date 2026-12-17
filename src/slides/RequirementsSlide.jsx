@@ -83,7 +83,7 @@ export function RequirementsSlide() {
         <WordTitle wide>Requirements and design</WordTitle>
         <Reveal delay={0.3}>
           <p className="subtitle light" style={{ margin: 0, fontSize: 28 }}>
-            Project Hydra traceability across {MODULES.length} modules — {totalReqs} functional requirements total
+            Hydra traceability across {MODULES.length} modules — {totalReqs} functional requirements total
           </p>
         </Reveal>
       </div>

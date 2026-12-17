@@ -3,11 +3,11 @@ import { Deck } from './components/DeckPrimitives';
 import {
   BrandsSlide,
   ChatGptSlide,
-  HowItWorksSlide,
   LiveDemoSlide,
   ThankYouSlide,
   TitleSlide,
 } from './slides/PlaceholderSlides';
+import { HowItWorksSlide } from './slides/HowItWorksSlide';
 import { ArchitectureSlide } from './slides/ArchitectureSlide';
 import { ObjectivesSlide } from './slides/ObjectivesSlide';
 import { RequirementsSlide } from './slides/RequirementsSlide';
@@ -15,10 +15,10 @@ import { TeamWorkSlide } from './slides/TeamWorkSlide';
 import { TestingSlide } from './slides/TestingSlide';
 
 const SLIDES = [
-  { id: 'title', label: 'Project Hydra', steps: 0, Component: TitleSlide },
+  { id: 'title', label: 'Hydra', steps: 0, Component: TitleSlide },
   { id: 'chatgpt', label: 'The ChatGPT answer', steps: 1, Component: ChatGptSlide },
   { id: 'brands', label: 'Ten brands left out', steps: 2, Component: BrandsSlide },
-  { id: 'how', label: 'How HAIGE works', steps: 2, Component: HowItWorksSlide },
+  { id: 'how', label: 'How Hydra works', steps: 2, Component: HowItWorksSlide },
   { id: 'architecture', label: 'System architecture', steps: 0, Component: ArchitectureSlide },
   { id: 'objectives', label: 'Objectives', steps: 0, Component: ObjectivesSlide },
   { id: 'requirements', label: 'Requirements and design', steps: 0, Component: RequirementsSlide },
