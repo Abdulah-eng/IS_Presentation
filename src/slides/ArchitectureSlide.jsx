@@ -434,30 +434,31 @@ export function ArchitectureSlide() {
 
             {/* M6 -> M5 (incident reports) */}
             <line
-              x1={473}
+              x1={460}
               y1={230}
-              x2={473}
+              x2={460}
               y2={178}
               stroke="#01012c"
               strokeWidth={2.2}
               markerEnd="url(#arrow-ink)"
             />
-            <text x={483} y={208} fontSize={12.5} fontWeight={600} fill="#4a4a68">
+            <text x={450} y={208} textAnchor="end" fontSize={12.5} fontWeight={600} fill="#4a4a68">
               incidents
             </text>
 
-            {/* M6 -> M4 (incidents & history) */}
+            {/* M5 -> M6 (commands & recovery plans) */}
             <line
-              x1={950}
-              y1={230}
-              x2={950}
-              y2={178}
+              x1={540}
+              y1={176}
+              x2={540}
+              y2={228}
               stroke="#01012c"
               strokeWidth={2.2}
+              strokeDasharray="5 4"
               markerEnd="url(#arrow-ink)"
             />
-            <text x={960} y={208} fontSize={12.5} fontWeight={600} fill="#4a4a68">
-              incidents &amp; history
+            <text x={550} y={208} fontSize={12.5} fontWeight={600} fill="#4a4a68">
+              commands &amp; plans
             </text>
 
             {/* M1 -> M6 (status reports) */}
