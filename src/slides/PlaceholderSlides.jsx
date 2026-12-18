@@ -1,5 +1,6 @@
 import React from 'react';
 import { motion } from 'framer-motion';
+import { ArrowSquareOut, PlayCircle } from '@phosphor-icons/react';
 import { EASE, Reveal, WordTitle } from '../components/DeckPrimitives';
 
 export function TitleSlide() {
@@ -66,54 +67,104 @@ export function TitleSlide() {
   );
 }
 
+const DEMO_VIEW_URL =
+  'https://drive.google.com/file/d/1X9-91gfQwmesJsYqfxDA73DNntBQoLJl/view?usp=sharing';
+const DEMO_EMBED_URL =
+  'https://drive.google.com/file/d/1X9-91gfQwmesJsYqfxDA73DNntBQoLJl/preview';
+
 export function LiveDemoSlide() {
   return (
     <div className="slide" style={{ background: 'var(--ink)', color: '#fff' }}>
+      {/* Header */}
       <div
         style={{
           position: 'absolute',
-          left: 128,
-          top: 0,
-          bottom: 0,
-          width: 960,
+          left: 110,
+          right: 110,
+          top: 56,
           display: 'flex',
-          flexDirection: 'column',
-          justifyContent: 'center',
-          alignItems: 'flex-start',
-          gap: 24,
+          alignItems: 'flex-end',
+          justifyContent: 'space-between',
         }}
       >
-        <Reveal delay={0.1}>
-          <span
-            style={{
-              fontSize: 21,
-              fontWeight: 700,
-              letterSpacing: '0.12em',
-              color: '#ffd43b',
-              textTransform: 'uppercase',
-            }}
-          >
-            Controlled Laboratory Prototype
-          </span>
-        </Reveal>
-        <WordTitle size={172} style={{ color: '#fff', letterSpacing: '-0.025em', textAlign: 'left' }}>
-          Live demo
-        </WordTitle>
-        <Reveal delay={0.45}>
-          <p style={{ margin: 0, fontSize: 30, lineHeight: 1.4, color: '#c9c9e0', fontWeight: 500 }}>
-            Snapshotted Windows 10/11 VMs &nbsp;·&nbsp; Isolated Broker Relay &nbsp;·&nbsp; Autonomous Sentinel Recovery
-          </p>
+        <div>
+          <Reveal delay={0.05}>
+            <span
+              style={{
+                display: 'inline-block',
+                fontSize: 16,
+                fontWeight: 800,
+                letterSpacing: '0.12em',
+                color: '#ffd43b',
+                textTransform: 'uppercase',
+                marginBottom: 8,
+              }}
+            >
+              Controlled Laboratory Prototype
+            </span>
+          </Reveal>
+          <WordTitle size={86} style={{ color: '#fff', letterSpacing: '-0.025em', textAlign: 'left' }}>
+            Live demo
+          </WordTitle>
+        </div>
+
+        <Reveal delay={0.3}>
+          <div style={{ display: 'flex', alignItems: 'center', gap: 12, color: '#c9c9e0', fontSize: 21, fontWeight: 600 }}>
+            <PlayCircle size={28} weight="fill" color="#ffd43b" />
+            <span>End-to-End Autonomous Recovery Walkthrough</span>
+          </div>
         </Reveal>
       </div>
 
-      {/* Moving 3D crystalline Hydra shield core */}
+      {/* Embedded Google Drive Video Player (16:9) */}
+      <Reveal
+        delay={0.25}
+        y={24}
+        style={{
+          position: 'absolute',
+          left: 110,
+          top: 212,
+          width: 1220,
+          height: 686,
+        }}
+      >
+        <div
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            width: '100%',
+            height: '100%',
+            borderRadius: 22,
+            border: '2.5px solid rgba(255, 212, 59, 0.55)',
+            background: '#08081e',
+            boxShadow: '0 28px 80px rgb(0 0 0 / 0.55)',
+            overflow: 'hidden',
+          }}
+        >
+          <iframe
+            src={DEMO_EMBED_URL}
+            title="Hydra Live Demo Video"
+            allow="autoplay; fullscreen"
+            allowFullScreen
+            style={{ width: '100%', height: '100%', border: 0, display: 'block' }}
+          />
+        </div>
+      </Reveal>
+
+      {/* Footer note */}
+      <Reveal delay={0.5} style={{ position: 'absolute', left: 110, top: 936 }}>
+        <p style={{ margin: 0, fontSize: 23, color: '#c9c9e0', fontWeight: 500 }}>
+          Snapshotted Windows 10/11 VMs &nbsp;·&nbsp; Isolated Broker Relay &nbsp;·&nbsp; Autonomous Sentinel Recovery
+        </p>
+      </Reveal>
+
+      {/* Right column: Moving 3D shield core + Open in Drive button */}
       <motion.div
         initial={{ opacity: 0, scale: 0.82, rotate: -6 }}
         animate={{
           opacity: 1,
           scale: 1,
-          y: [0, -22, 0],
-          rotate: [0, 1.5, 0],
+          y: [0, -18, 0],
+          rotate: [0, 1.4, 0],
         }}
         transition={{
           opacity: { duration: 0.9, ease: EASE, delay: 0.25 },
@@ -123,10 +174,10 @@ export function LiveDemoSlide() {
         }}
         style={{
           position: 'absolute',
-          left: 1110,
-          top: 190,
-          width: 700,
-          height: 700,
+          left: 1378,
+          top: 215,
+          width: 440,
+          height: 440,
           pointerEvents: 'none',
         }}
       >
@@ -144,6 +195,55 @@ export function LiveDemoSlide() {
           }}
         />
       </motion.div>
+
+      <Reveal
+        delay={0.55}
+        y={16}
+        style={{
+          position: 'absolute',
+          left: 1378,
+          top: 684,
+          width: 440,
+        }}
+      >
+        <div
+          onClick={(e) => e.stopPropagation()}
+          style={{
+            borderRadius: 20,
+            border: '1.5px solid rgba(255,255,255,0.16)',
+            background: 'rgba(255,255,255,0.06)',
+            padding: '22px 24px',
+            display: 'flex',
+            flexDirection: 'column',
+            gap: 16,
+          }}
+        >
+          <div style={{ fontSize: 18, lineHeight: 1.4, color: '#d7d7eb', fontWeight: 500 }}>
+            Click play inside the frame, or open the recording directly in a new tab.
+          </div>
+          <a
+            href={DEMO_VIEW_URL}
+            target="_blank"
+            rel="noreferrer"
+            style={{
+              display: 'inline-flex',
+              alignItems: 'center',
+              justifyContent: 'center',
+              gap: 10,
+              padding: '14px 20px',
+              borderRadius: 999,
+              background: '#ffd43b',
+              color: '#01012c',
+              fontSize: 20,
+              fontWeight: 800,
+              textDecoration: 'none',
+            }}
+          >
+            <span>Open in Google Drive</span>
+            <ArrowSquareOut size={22} weight="bold" />
+          </a>
+        </div>
+      </Reveal>
     </div>
   );
 }
