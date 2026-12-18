@@ -5,6 +5,7 @@ import {
   ThankYouSlide,
   TitleSlide,
 } from './slides/PlaceholderSlides';
+import { AbstractSlide } from './slides/AbstractSlide';
 import { ProblemSlide } from './slides/ProblemSlide';
 import { GapSlide } from './slides/GapSlide';
 import { HowItWorksSlide } from './slides/HowItWorksSlide';
@@ -16,6 +17,7 @@ import { TestingSlide } from './slides/TestingSlide';
 
 const SLIDES = [
   { id: 'title', label: 'Hydra', steps: 0, Component: TitleSlide },
+  { id: 'abstract', label: 'Abstract', steps: 0, Component: AbstractSlide },
   { id: 'problem', label: 'When defenses strike', steps: 0, Component: ProblemSlide },
   { id: 'gap', label: 'Why existing tools fall short', steps: 0, Component: GapSlide },
   { id: 'how', label: 'How Hydra works', steps: 2, Component: HowItWorksSlide },
