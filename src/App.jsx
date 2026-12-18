@@ -16,6 +16,7 @@ import { TeamWorkSlide } from './slides/TeamWorkSlide';
 import { RoadmapSlide } from './slides/RoadmapSlide';
 import { CollaborationSlide } from './slides/CollaborationSlide';
 import { TestingSlide } from './slides/TestingSlide';
+import { RegistrationFlowSlide } from './slides/RegistrationFlowSlide';
 
 const SLIDES = [
   { id: 'title', label: 'Hydra', steps: 0, Component: TitleSlide },
@@ -30,6 +31,7 @@ const SLIDES = [
   { id: 'roadmap', label: 'Plan to the final defence', steps: 0, Component: RoadmapSlide },
   { id: 'collaboration', label: 'Collaboration on Jira', steps: 0, Component: CollaborationSlide },
   { id: 'testing', label: 'Testing and verification', steps: 0, Component: TestingSlide },
+  { id: 'registration', label: 'Device registration flow', steps: 0, Component: RegistrationFlowSlide },
   { id: 'demo', label: 'Live demo', steps: 0, Component: LiveDemoSlide },
   { id: 'thanks', label: 'Thank you', steps: 0, Component: ThankYouSlide },
 ];
