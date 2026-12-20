@@ -12,7 +12,7 @@ const WORKFLOW_ITEMS = [
   {
     icon: Kanban,
     title: 'Jira Kanban Board (Hydra · KAN)',
-    text: 'Every module (KAN-4 through KAN-9) is tracked across In Progress, In Review, and Done columns with clear owners (MA & MS).',
+    text: 'Every module (KAN-4 through KAN-9) is tracked across In Progress, In Review, and Done columns for sprint visibility.',
   },
   {
     icon: CheckCircle,
@@ -27,7 +27,7 @@ const WORKFLOW_ITEMS = [
   {
     icon: GitBranch,
     title: 'GitHub Version Control',
-    text: 'Codebase and SRS synced in Abdulah-eng/Project_Hydra alongside Jira task milestones.',
+    text: 'Codebase and documentation synced in Abdulah-eng/IS_Presentation alongside Jira task milestones.',
   },
 ];
 
@@ -100,7 +100,7 @@ export function CollaborationSlide() {
             Live Jira Space: <span style={{ color: 'var(--ink-2)' }}>Hydra (Project Key: KAN)</span>
           </span>
           <span style={{ fontSize: 19, fontWeight: 600, color: 'var(--ink-2)' }}>
-            Assignees: <b>MA</b> (Muhammad Abdullah) &nbsp;·&nbsp; <b>MS</b> (Abdullah Saleem)
+            Synced with GitHub: <b>Abdulah-eng/IS_Presentation</b>
           </span>
         </div>
       </Reveal>

@@ -16,7 +16,7 @@ export function TitleSlide() {
             textTransform: 'uppercase',
           }}
         >
-          NUST SEECS &nbsp;|&nbsp; Department of Computing
+          NUST SEECS &nbsp;|&nbsp; Information Security
         </span>
       </Reveal>
       <h1
@@ -53,12 +53,14 @@ export function TitleSlide() {
       </Reveal>
       <Reveal delay={0.9} style={{ marginTop: 48 }}>
         <span className="pill" style={{ padding: '14px 64px', fontSize: 32, fontWeight: 600 }}>
-          FYP Mid-Defence Presentation
+          Information Security &nbsp;·&nbsp; Semester Project
         </span>
       </Reveal>
-      <Reveal delay={1.1} style={{ marginTop: 88, textAlign: 'center', fontSize: 30, lineHeight: 1.42 }}>
-        <div style={{ fontWeight: 700 }}>Muhammad Abdullah, Abdullah Saleem</div>
-        <div style={{ color: 'var(--ink-2)' }}>Advisor: Dr. Mehadi Hussain | Co-Advisor: Dr. Madiha</div>
+      <Reveal delay={1.1} style={{ marginTop: 76, textAlign: 'center', fontSize: 28, lineHeight: 1.48 }}>
+        <div style={{ fontWeight: 700 }}>
+          Muhammad Abdullah &nbsp;·&nbsp; Abdurrehman Shafique &nbsp;·&nbsp; Mohammad Taimoor Asad &nbsp;·&nbsp; Ammer Saeed
+        </div>
+        <div style={{ color: 'var(--ink-2)', marginTop: 6 }}>Instructor: Dr. Muhammad Ashraf</div>
         <div style={{ color: 'var(--ink-3)', fontSize: 21, marginTop: 14 }}>
           Controlled laboratory research prototype for cybersecurity research and education
         </div>
@@ -261,7 +263,7 @@ export function ThankYouSlide() {
             textTransform: 'uppercase',
           }}
         >
-          NUST SEECS &nbsp;|&nbsp; Department of Computing
+          NUST SEECS &nbsp;|&nbsp; Information Security
         </span>
       </Reveal>
       <h1
@@ -293,12 +295,14 @@ export function ThankYouSlide() {
       </Reveal>
       <Reveal delay={0.9} style={{ marginTop: 44 }}>
         <span className="pill" style={{ padding: '14px 56px', fontSize: 30, fontWeight: 600 }}>
-          HYDRA | FYP Mid-Defence Presentation
+          HYDRA | Information Security Semester Project
         </span>
       </Reveal>
-      <Reveal delay={1.1} style={{ marginTop: 76, textAlign: 'center', fontSize: 30, lineHeight: 1.45 }}>
-        <div style={{ fontWeight: 700 }}>Muhammad Abdullah, Abdullah Saleem</div>
-        <div style={{ color: 'var(--ink-2)' }}>Advisor: Dr. Mehadi Hussain | Co-Advisor: Dr. Madiha</div>
+      <Reveal delay={1.1} style={{ marginTop: 68, textAlign: 'center', fontSize: 28, lineHeight: 1.48 }}>
+        <div style={{ fontWeight: 700 }}>
+          Muhammad Abdullah &nbsp;·&nbsp; Abdurrehman Shafique &nbsp;·&nbsp; Mohammad Taimoor Asad &nbsp;·&nbsp; Ammer Saeed
+        </div>
+        <div style={{ color: 'var(--ink-2)', marginTop: 6 }}>Instructor: Dr. Muhammad Ashraf</div>
         <div style={{ color: 'var(--ink-3)', fontSize: 20, marginTop: 12 }}>
           Controlled laboratory research prototype for cybersecurity research and education
         </div>
