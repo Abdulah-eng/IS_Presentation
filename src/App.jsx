@@ -28,7 +28,7 @@ const SLIDES = [
   { id: 'objectives', label: 'Objectives', steps: 0, Component: ObjectivesSlide },
   { id: 'requirements', label: 'Requirements and design', steps: 0, Component: RequirementsSlide },
   { id: 'progress', label: 'Team work division', steps: 0, Component: TeamWorkSlide },
-  { id: 'roadmap', label: 'Plan to the final defence', steps: 0, Component: RoadmapSlide },
+  { id: 'roadmap', label: 'Project execution & roadmap', steps: 0, Component: RoadmapSlide },
   { id: 'collaboration', label: 'Collaboration on Jira', steps: 0, Component: CollaborationSlide },
   { id: 'testing', label: 'Testing and verification', steps: 0, Component: TestingSlide },
   { id: 'registration', label: 'Device registration flow', steps: 0, Component: RegistrationFlowSlide },

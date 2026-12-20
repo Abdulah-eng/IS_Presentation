@@ -8,7 +8,7 @@ const MONTHS = ['Oct', 'Nov', 'Dec', 'Jan', 'Feb', 'Mar'];
 const TASKS = [
   {
     name: 'M1 Payload / C2 Agent',
-    owner: 'Abdullah Saleem',
+    owner: 'Abdurrehman Shafique',
     start: 0,
     end: 1.85,
     status: 'done',
@@ -24,7 +24,7 @@ const TASKS = [
   },
   {
     name: 'M3 Sentinel (Health Monitor)',
-    owner: 'Abdullah Saleem',
+    owner: 'Mohammad Taimoor Asad',
     start: 0.9,
     end: 2.35,
     status: 'done',
@@ -32,7 +32,7 @@ const TASKS = [
   },
   {
     name: 'M6 Cloud Transport Abstraction',
-    owner: 'Abdullah Saleem',
+    owner: 'Abdurrehman Shafique',
     start: 1.0,
     end: 2.4,
     status: 'done',
@@ -40,7 +40,7 @@ const TASKS = [
   },
   {
     name: 'M5 Controller (40–60%)',
-    owner: 'Abdullah Saleem',
+    owner: 'Mohammad Taimoor Asad',
     start: 1.65,
     end: 3.1,
     status: 'active',
@@ -56,7 +56,7 @@ const TASKS = [
   },
   {
     name: 'M7 Artifact Store & Build Farm (40–60%)',
-    owner: 'Muhammad Abdullah',
+    owner: 'Ammer Saeed',
     start: 2.1,
     end: 3.8,
     status: 'active',
@@ -71,7 +71,7 @@ const TASKS = [
     bold: false,
   },
   {
-    name: 'Lab AV Evaluation & Final Defence',
+    name: 'Lab AV Evaluation & Project Demo',
     owner: 'Team',
     start: 1.0,
     end: 6.0,
@@ -94,11 +94,11 @@ export function RoadmapSlide() {
     <div className="slide">
       <div className="center-col" style={{ paddingTop: 62, gap: 10 }}>
         <WordTitle wide size={88}>
-          Plan to the final defence
+          Project execution &amp; roadmap
         </WordTitle>
         <Reveal delay={0.25}>
           <p className="subtitle light" style={{ margin: 0, fontSize: 25 }}>
-            Completed foundation modules, active December milestones, and roadmap through final defence
+            Completed foundation modules, active December milestones, and semester project roadmap
           </p>
         </Reveal>
       </div>

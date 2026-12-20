@@ -12,7 +12,7 @@ const WORKFLOW_ITEMS = [
   {
     icon: Kanban,
     title: 'Jira Kanban Board (Hydra · KAN)',
-    text: 'Every module (KAN-4 through KAN-9) is tracked across In Progress, In Review, and Done columns with clear owners (MA & MS).',
+    text: 'Every module (KAN-4 through KAN-9) is tracked across In Progress, In Review, and Done columns with clear owners.',
   },
   {
     icon: CheckCircle,
@@ -99,8 +99,8 @@ export function CollaborationSlide() {
           <span style={{ fontSize: 20, fontWeight: 700, color: 'var(--ink)' }}>
             Live Jira Space: <span style={{ color: 'var(--ink-2)' }}>Hydra (Project Key: KAN)</span>
           </span>
-          <span style={{ fontSize: 19, fontWeight: 600, color: 'var(--ink-2)' }}>
-            Assignees: <b>MA</b> (Muhammad Abdullah) &nbsp;·&nbsp; <b>MS</b> (Abdullah Saleem)
+          <span style={{ fontSize: 18, fontWeight: 600, color: 'var(--ink-2)' }}>
+            IS Team: Muhammad Abdullah, Abdurrehman Shafique, Mohammad Taimoor Asad, Ammer Saeed
           </span>
         </div>
       </Reveal>
