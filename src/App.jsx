@@ -9,6 +9,7 @@ import { AbstractSlide } from './slides/AbstractSlide';
 import { ProblemSlide } from './slides/ProblemSlide';
 import { GapSlide } from './slides/GapSlide';
 import { HowItWorksSlide } from './slides/HowItWorksSlide';
+import { UsesSlide } from './slides/UsesSlide';
 import { ArchitectureSlide } from './slides/ArchitectureSlide';
 import { TeamWorkSlide } from './slides/TeamWorkSlide';
 import { RoadmapSlide } from './slides/RoadmapSlide';
@@ -22,6 +23,7 @@ const SLIDES = [
   { id: 'problem', label: 'When defenses strike', steps: 0, Component: ProblemSlide },
   { id: 'gap', label: 'Why existing tools fall short', steps: 0, Component: GapSlide },
   { id: 'how', label: 'How Hydra works', steps: 2, Component: HowItWorksSlide },
+  { id: 'uses', label: 'Capabilities & uses', steps: 0, Component: UsesSlide },
   { id: 'architecture', label: 'System architecture', steps: 0, Component: ArchitectureSlide },
   { id: 'progress', label: 'Team work division', steps: 0, Component: TeamWorkSlide },
   { id: 'roadmap', label: 'Project timeline & progress', steps: 0, Component: RoadmapSlide },
